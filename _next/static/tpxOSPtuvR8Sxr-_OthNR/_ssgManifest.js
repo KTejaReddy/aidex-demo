@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fagents\u002F[slug]","\u002Fcategory\u002F[slug]","\u002Fskill\u002F[slug]","\u002Fslash-commands\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
